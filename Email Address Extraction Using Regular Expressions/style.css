@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff4cc;
+    color: #333;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 50px auto;
+}
+
+.card,
+.result-card {
+    background-color: #fffdf5;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(120, 90, 20, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #7a5200;
+    margin-bottom: 15px;
+}
+
+.description {
+    text-align: center;
+    color: #6b6250;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #604a00;
+    margin-bottom: 8px;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9c477;
+    border-radius: 8px;
+    resize: vertical;
+    font-size: 15px;
+    background-color: #fffaf0;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #c99a00;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #c99a00;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a87d00;
+}
+
+.success-message {
+    background-color: #fff1b8;
+    border-left: 5px solid #c99a00;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+}
+
+.success-message h2,
+.info-message h2 {
+    color: #7a5200;
+    margin-bottom: 10px;
+}
+
+.email-list {
+    margin-top: 20px;
+}
+
+.email-box {
+    background-color: #fff8dc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #e5d18a;
+    font-weight: bold;
+}
+
+.info-message {
+    background-color: #fff8dc;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+    border-left: 5px solid #d4a017;
+}
+
+.back-button {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #8c6a00;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.back-button:hover {
+    background-color: #6f5300;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .card,
+    .result-card {
+        padding: 25px;
+    }
+}

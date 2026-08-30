@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2: Branch-wise Sales Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Branch-wise Sales Analysis</h1>
+</header>
+
+<main>
+
+    <section class="dashboard">
+
+        <div class="summary-card">
+            <div class="icon"></div>
+            <div>
+                <h3>Total Branches</h3>
+                <p>4</p>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <div class="icon"></div>
+            <div>
+                <h3>Total Sales</h3>
+                <p>₹1,165,000</p>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <div class="icon"></div>
+            <div>
+                <h3>Average Sales</h3>
+                <p>₹291,250</p>
+            </div>
+        </div>
+
+        <div class="summary-card">
+            <div class="icon"></div>
+            <div>
+                <h3>Top Branch</h3>
+                <p>Chennai</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="report-section">
+
+        <div class="section-title">
+            <h2>Monthly Sales Report</h2>
+            <p>Sales performance of all branches</p>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Branch</th>
+                        <th>January</th>
+                        <th>February</th>
+                        <th>March</th>
+                        <th>April</th>
+                        <th>Total Sales</th>
+                        <th>Average</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td class="branch-name">Chennai</td>
+                        <td>₹85,000</td>
+                        <td>₹92,000</td>
+                        <td>₹98,000</td>
+                        <td>₹1,05,000</td>
+                        <td class="total">₹3,80,000</td>
+                        <td>₹95,000</td>
+                    </tr>
+
+                    <tr>
+                        <td class="branch-name">Coimbatore</td>
+                        <td>₹72,000</td>
+                        <td>₹78,000</td>
+                        <td>₹85,000</td>
+                        <td>₹90,000</td>
+                        <td class="total">₹3,25,000</td>
+                        <td>₹81,250</td>
+                    </tr>
+
+                    <tr>
+                        <td class="branch-name">Madurai</td>
+                        <td>₹65,000</td>
+                        <td>₹70,000</td>
+                        <td>₹76,000</td>
+                        <td>₹82,000</td>
+                        <td class="total">₹2,93,000</td>
+                        <td>₹73,250</td>
+                    </tr>
+
+                    <tr>
+                        <td class="branch-name">Trichy</td>
+                        <td>₹58,000</td>
+                        <td>₹64,000</td>
+                        <td>₹70,000</td>
+                        <td>₹75,000</td>
+                        <td class="total">₹2,67,000</td>
+                        <td>₹66,750</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <section class="report-section">
+
+        <div class="section-title">
+            <h2>Branch Performance Ranking</h2>
+            <p>Branches ranked according to total sales</p>
+        </div>
+
+        <div class="ranking-container">
+
+            <div class="ranking-row">
+                <div class="rank">#1</div>
+                <div class="branch-info">
+                    <strong>Chennai</strong>
+                    <div class="progress">
+                        <div class="progress-bar" style="width:100%;"></div>
+                    </div>
+                </div>
+                <div class="ranking-sales">₹3,80,000</div>
+            </div>
+
+            <div class="ranking-row">
+                <div class="rank">#2</div>
+                <div class="branch-info">
+                    <strong>Coimbatore</strong>
+                    <div class="progress">
+                        <div class="progress-bar" style="width:85.5%;"></div>
+                    </div>
+                </div>
+                <div class="ranking-sales">₹3,25,000</div>
+            </div>
+
+            <div class="ranking-row">
+                <div class="rank">#3</div>
+                <div class="branch-info">
+                    <strong>Madurai</strong>
+                    <div class="progress">
+                        <div class="progress-bar" style="width:77.1%;"></div>
+                    </div>
+                </div>
+                <div class="ranking-sales">₹2,93,000</div>
+            </div>
+
+            <div class="ranking-row">
+                <div class="rank">#4</div>
+                <div class="branch-info">
+                    <strong>Trichy</strong>
+                    <div class="progress">
+                        <div class="progress-bar" style="width:70.3%;"></div>
+                    </div>
+                </div>
+                <div class="ranking-sales">₹2,67,000</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="statistics">
+
+        <div class="stat-box best">
+            <span></span>
+            <h3>Best Performing Branch</h3>
+            <h2>Chennai</h2>
+            <p>₹3,80,000</p>
+        </div>
+
+        <div class="stat-box lowest">
+            <span></span>
+            <h3>Lowest Performing Branch</h3>
+            <h2>Trichy</h2>
+            <p>₹2,67,000</p>
+        </div>
+
+    </section>
+</main>
+<footer>
+    <p>CS23C10 – Web Design and Development</p>
+</footer>
+</body>
+</html>

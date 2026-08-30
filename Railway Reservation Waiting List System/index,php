@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Railway Reservation Waiting List</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Railway Reservation System</h1>
+
+            <p class="description">
+                Enter passenger names to manage the waiting list
+                and allocate seats after cancellations.
+            </p>
+
+            <form action="process.php" method="POST">
+
+                <div class="form-group">
+
+                    <label for="confirmed">
+                        Number of Confirmed Seats
+                    </label>
+
+                    <input
+                        type="number"
+                        id="confirmed"
+                        name="confirmed"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="waiting">
+                        Waiting List Passengers
+                    </label>
+
+                    <textarea
+                        id="waiting"
+                        name="waiting"
+                        rows="6"
+                        placeholder="Enter one passenger name per line"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="cancelled">
+                        Number of Cancellations
+                    </label>
+
+                    <input
+                        type="number"
+                        id="cancelled"
+                        name="cancelled"
+                        min="0"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit">
+                    Process Reservation
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

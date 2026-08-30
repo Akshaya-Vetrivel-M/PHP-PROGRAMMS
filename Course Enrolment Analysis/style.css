@@ -1,0 +1,213 @@
+/* General Page Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff4cc;
+    color: #333;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Main Card */
+.card,
+.result-card {
+    background-color: #fffdf5;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(120, 90, 20, 0.15);
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #7a5200;
+    margin-bottom: 15px;
+}
+
+.description {
+    text-align: center;
+    color: #6b6250;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #604a00;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d9c477;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fffaf0;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #c99a00;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #c99a00;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a87d00;
+}
+
+/* Summary Section */
+.summary-container {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.summary-box {
+    flex: 1;
+    background-color: #fff1b8;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #e0c96d;
+}
+
+.summary-box h3 {
+    color: #725500;
+    margin-bottom: 10px;
+}
+
+.summary-box p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #9a7000;
+}
+
+/* Popular Course */
+.popular-course {
+    background-color: #fff8dc;
+    padding: 20px;
+    border-left: 5px solid #d4a017;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.popular-course h2 {
+    color: #7a5200;
+    margin-bottom: 10px;
+}
+
+/* Table */
+.table-title {
+    color: #7a5200;
+    margin-bottom: 15px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffdf5;
+}
+
+table th {
+    background-color: #c99a00;
+    color: white;
+    padding: 13px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eadca8;
+}
+
+table tr:nth-child(even) {
+    background-color: #fff8dc;
+}
+
+table tr:hover {
+    background-color: #fff1b8;
+}
+
+/* Analysis */
+.analysis {
+    background-color: #fff8dc;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: 1px solid #e5d18a;
+}
+
+.analysis h2 {
+    color: #7a5200;
+    margin-bottom: 15px;
+}
+
+.analysis p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Back Button */
+.back-button {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: #8c6a00;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.back-button:hover {
+    background-color: #6f5300;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .summary-container {
+        flex-direction: column;
+    }
+
+    .card,
+    .result-card {
+        padding: 25px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+}
